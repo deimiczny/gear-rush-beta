@@ -1,0 +1,1 @@
+(function(){"use strict";self.onmessage=({data:{bitmap:e,type:n,quality:t}})=>{const s=new OffscreenCanvas(e.width,e.height);s.getContext("2d").drawImage(e,0,0),e.close(),s.convertToBlob({type:n,quality:t}).then(o=>self.postMessage(o),()=>self.postMessage(null))}})();

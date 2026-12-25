@@ -10,8 +10,15 @@
     <title>Gear Rush</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-Bljetkgl.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CtMtmUWp.css">
+    <!-- The look until style.css arrives: no white page, no rotate message. style.css overrides all of it. -->
+    <style>
+      html { background: #0f1622; }
+      body { margin: 0; }
+      #app { height: 100vh; height: 100dvh; width: min(100vw, 62.5vh); width: min(100vw, 62.5dvh); margin: 0 auto; background: linear-gradient(#9ed8f5, #fcefd4); }
+      #rotate { display: none; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-DP9mBYH1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cc6AaEQp.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="app">
